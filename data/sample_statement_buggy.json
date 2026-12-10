@@ -1,0 +1,125 @@
+{
+  "opening_balance": "12500.00",
+  "rows": [
+    {
+      "date": "2026-11-01",
+      "kind": "SALARY",
+      "narration": "NEFT salary credit",
+      "credit": "42000.00",
+      "debit": "0.00",
+      "balance": "54500.00"
+    },
+    {
+      "date": "2026-11-01",
+      "kind": "UPI",
+      "narration": "UPI groceries",
+      "credit": "0.00",
+      "debit": "850.00",
+      "balance": "53650.00"
+    },
+    {
+      "date": "2026-11-02",
+      "kind": "UPI",
+      "narration": "UPI pharmacy",
+      "credit": "0.00",
+      "debit": "425.00",
+      "balance": "53225.00"
+    },
+    {
+      "date": "2026-11-03",
+      "kind": "NEFT",
+      "narration": "NEFT rent",
+      "credit": "0.00",
+      "debit": "13000.00",
+      "balance": "40225.00"
+    },
+    {
+      "date": "2026-11-04",
+      "kind": "UPI",
+      "narration": "UPI transfer received",
+      "credit": "1500.00",
+      "debit": "0.00",
+      "balance": "41725.00"
+    },
+    {
+      "date": "2026-11-05",
+      "kind": "NACH_EMI",
+      "narration": "NACH EMI mandate LG-A",
+      "credit": "0.00",
+      "debit": "3200.00",
+      "balance": "38525.00"
+    },
+    {
+      "date": "2026-11-06",
+      "kind": "NACH_RETURN",
+      "narration": "NACH EMI return LG-A",
+      "credit": "3200.00",
+      "debit": "0.00",
+      "balance": "41725.00"
+    },
+    {
+      "date": "2026-11-06",
+      "kind": "RETURN_FEE",
+      "narration": "NACH return fee LG-A",
+      "credit": "0.00",
+      "debit": "250.00",
+      "balance": "41475.00"
+    },
+    {
+      "date": "2026-11-07",
+      "kind": "NACH_EMI",
+      "narration": "NACH EMI mandate LG-B",
+      "credit": "4500.00",
+      "debit": "",
+      "balance": "36975.00"
+    },
+    {
+      "date": "2026-11-08",
+      "kind": "UPI",
+      "narration": "UPI fuel",
+      "credit": "0.00",
+      "debit": "1200.00",
+      "balance": "35775.00"
+    },
+    {
+      "date": "2026-11-08",
+      "kind": "UPI",
+      "narration": "UPI cafe",
+      "credit": "0.00",
+      "debit": "350.00",
+      "balance": "35425.00"
+    },
+    {
+      "date": "2026-11-10",
+      "kind": "NEFT",
+      "narration": "NEFT reimbursement",
+      "credit": "2100.00",
+      "debit": "0.00",
+      "balance": "37525.00"
+    },
+    {
+      "date": "2026-11-11",
+      "kind": "UPI",
+      "narration": "UPI utilities",
+      "credit": "0.00",
+      "debit": "999.00",
+      "balance": "36526.00"
+    },
+    {
+      "date": "2026-11-13",
+      "kind": "NACH_EMI",
+      "narration": "NACH EMI mandate LG-C",
+      "credit": "0.00",
+      "debit": "1850.00",
+      "balance": "34676.00"
+    },
+    {
+      "date": "2026-11-15",
+      "kind": "UPI",
+      "narration": "UPI mobile recharge",
+      "credit": "0.00",
+      "debit": "299.00",
+      "balance": "34377.00"
+    }
+  ]
+}
